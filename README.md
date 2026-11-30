@@ -78,19 +78,29 @@ streaming-pricing-unit-economics/
 | Plans at or above 3.0× target | 3 of 14 |
 | Monthly churn range | 2.2% – 9.0% |
 
-### Executive Dashboard
+### Executive Dashboard (Excel model)
 
 ![Executive Dashboard — Summary Tab](images/resumo-screenshot-01.jpg)
 
 ![MRR & Contribution Margin by Plan Type](images/resumo-screenshot-02.jpg)
 
-### Unit Economics — LTV/CAC & Payback
+### Unit Economics — LTV/CAC & Payback (Excel model)
 
 ![Unit Economics — LTV/CAC Ranking and Payback Analysis](images/unit-economics-01.jpg)
 
-### Price Sensitivity
+### Price Sensitivity (Excel model)
 
 ![Price Sensitivity Grid — NexStream Premium](images/sensibilidade-01.jpg)
+
+### Python Notebook Charts
+
+![LTV/CAC Ranking — All 14 Plans](images/ltv_cac_ranking.png)
+
+![Revenue Waterfall — Best vs Worst Plan](images/revenue_waterfall.png)
+
+![Cohort Survival & Cumulative Cash Flow](images/cohort_survival.png)
+
+![Price Sensitivity — NexStream Premium with Churn Elasticity](images/price_sensitivity.png)
 
 ---
 
