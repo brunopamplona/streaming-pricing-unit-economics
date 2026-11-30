@@ -24,17 +24,18 @@ streaming-pricing-unit-economics/
 ├── README.md
 ├── model/
 │   └── streaming_pricing_unit_economics.xlsx   ← main model (7 tabs)
+├── analysis/
+│   ├── pricing_analysis.ipynb                  ← Python notebook: waterfall, LTV/CAC, cohort, sensitivity
+│   ├── unit_economics.md                       ← per-plan contribution margin analysis
+│   ├── cohort_analysis.md                      ← 36-month survival & payback
+│   └── price_sensitivity.md                    ← price × churn elasticity findings
 ├── documentation/
 │   ├── business_context.md                     ← problem framing & market context
 │   ├── methodology.md                          ← revenue waterfall & LTV formula
 │   ├── pricing_strategy.md                     ← plan portfolio & pricing rationale
 │   └── assumptions_limitations.md              ← model boundaries & next steps
-├── analysis/
-│   ├── unit_economics.md                       ← per-plan contribution margin analysis
-│   ├── cohort_analysis.md                      ← 36-month survival & payback
-│   └── price_sensitivity.md                    ← price × churn elasticity findings
 └── images/
-    └── (screenshots exported from the model)
+    └── (screenshots & charts exported from the model)
 ```
 
 ---
@@ -76,6 +77,20 @@ streaming-pricing-unit-economics/
 | Worst LTV/CAC (Sports à la carte) | 1.2× |
 | Plans at or above 3.0× target | 3 of 14 |
 | Monthly churn range | 2.2% – 9.0% |
+
+### Executive Dashboard
+
+![Executive Dashboard — Summary Tab](images/resumo-screenshot-01.jpg)
+
+![MRR & Contribution Margin by Plan Type](images/resumo-screenshot-02.jpg)
+
+### Unit Economics — LTV/CAC & Payback
+
+![Unit Economics — LTV/CAC Ranking and Payback Analysis](images/unit-economics-01.jpg)
+
+### Price Sensitivity
+
+![Price Sensitivity Grid — NexStream Premium](images/sensibilidade-01.jpg)
 
 ---
 
@@ -126,18 +141,6 @@ To evaluate a new pricing scenario: change the price in the **Planos** tab → r
 - Price elasticity modeling and sensitivity grids
 - Executive dashboard design for monetization decisions
 - Minimum guarantee (MG) economics and shortfall allocation
-
----
-
-## Related Portfolio Projects
-
-| Repository | Competency |
-|------------|-----------|
-| `streaming-incrementality-playbook` | Incrementality & Causal Inference |
-| `streaming-marketing-mix-model` | Marketing Measurement (MMM) |
-| `streaming-churn-forecasting` | Predictive Analytics |
-| `geolift-incrementality` | Geo-Experimentation |
-| **`streaming-pricing-unit-economics`** | **Pricing & Monetization Strategy** |
 
 ---
 
